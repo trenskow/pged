@@ -23,13 +23,13 @@
 	},
 	"homepage": "https://github.com/trenskow/pged#readme",
 	"dependencies": {
-		"@trenskow/async-event-emitter": "^0.1.166",
-		"@trenskow/caseit": "^1.4.35",
+		"@trenskow/async-event-emitter": "^0.1.167",
+		"@trenskow/caseit": "^1.4.36",
 		"@trenskow/custom-promise": "^0.13.33",
-		"@trenskow/parse": "^0.1.62",
+		"@trenskow/parse": "^0.1.63",
 		"@trenskow/wait": "^1.3.134",
 		"pg": "^8.23.1",
-		"puqeue": "^1.1.46"
+		"puqeue": "^1.1.47"
 	},
 	"devDependencies": {
 		"@eslint/eslintrc": "^3.3.7",
