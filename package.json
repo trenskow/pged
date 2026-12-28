@@ -23,7 +23,7 @@
 	},
 	"homepage": "https://github.com/trenskow/pged#readme",
 	"dependencies": {
-		"@trenskow/async-event-emitter": "^0.1.172",
+		"@trenskow/async-event-emitter": "^0.1.173",
 		"@trenskow/caseit": "^1.4.37",
 		"@trenskow/custom-promise": "^0.13.34",
 		"@trenskow/parse": "^0.1.63",
